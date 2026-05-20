@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For my Anne with an E❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music.mp3" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">▶ Play Music</button>
+
+<!-- MUSIC -->
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+    const music = document.getElementById("music.mp3");
+    const btn = document.getElementById("musicBtn");
+
+    btn.addEventListener("click", async () => {
+        if (music.paused) {
+            await music.play();
+            btn.textContent = "⏸ Pause Music";
+        } else {
+            music.pause();
+            btn.textContent = "▶ Play Music";
+        }
+    });
+});
+</script>
+<!-- HERO -->
+<section class="hero fade-in">
+    <h1>Happy Anniversary, aking Sweetheart! ❤️</h1>
+    <p>The woman of my dreams(na may crush lang sakin dati), my forever(enemy).</p>
+</section>
+
+<!-- STORY -->
+<section class="story fade-in">
+    <h2>Our Story</h2>
+    <p>
+        From the moment you came into my life, everything changed.
+        You are not just someone I love—you are the life I want to build,
+        the future I want to chase, and the person I want beside me through it all.<br><br>
+
+        Every laugh we share, every quiet moment, reminds me that life is infinitely sweeter with you by my side.  
+        You make ordinary days feel magical, and even the hardest moments are lighter when we face them together.  
+        I am endlessly grateful for your love, your patience, and the way your smile brightens even my darkest days.  
+        With you, I’ve learned that home isn’t a place—it’s a person. And you are my home.  
+        Our love is my favorite adventure, and I can’t wait to see where the next chapters take us—always together.
+    </p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery fade-in">
+    <h2>Our Memories 📸</h2>
+
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="494308669_3229030760581042_5930774098444152691_n.jpg">
+            <p>kikinis ng mga person, pag uwi brownout! wahahaha ❤️</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="494761527_3229030940581024_1485125395827846878_n.jpg">
+            <p>Days that feel long but is worth it with u by my side uwu ❤️</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="494778853_3229030763914375_813736111373463501_n.jpg">
+            <p>sabi ni ateng nag pipicture taas mo daw kamay mo!!! ❤️🏍️</p>
+        </div>
+    </div>
+</section>
+
+<!-- LETTER -->
+<section class="letter fade-in">
+    <h2>My Letter to You 💌</h2>
+    <p id="typed-text"></p>
+</section>
+
+<!-- FINAL -->
+<section class="fade-in">
+    <h2>One Last Thing...</h2>
+    <p>I’d like you to know that I'd choose you. In every lifetime. Always.</p>
+</section>
+
+<footer>
+    <p>again, happy anniversary sa paborito kong sweetheart!❤️(bawi ako pag meron na ko trabaho HAHAHA) </p>
+</footer>
+
+<!-- SCRIPTS (ALL SAFE & FIXED) -->
+<script>
+// HEARTS
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}, 500);
+
+
+// MUSIC BUTTON (FIXED)
+window.addEventListener("DOMContentLoaded", () => {
+    const music = document.getElementById("bgMusic");
+    const btn = document.getElementById("musicBtn");
+
+    btn.addEventListener("click", () => {
+        if (music.paused) {
+            music.play();
+            btn.textContent = "⏸ Pause Music";
+        } else {
+            music.pause();
+            btn.textContent = "▶ Play Music";
+        }
+    });
+});
+
+
+// TYPEWRITER
+const text = `Anne, sweetheart, laham, sah, 
+
+
+You are the woman of my dreams—the one I want to marry,
+the one I want to spend the rest of my life with.
+Just like what this song tells, ikaw palagi ang uuwian. uwu
+
+I really admire how strong and hardworking you are. I know things haven’t always been easy for you, but you still kept going and kept fighting for your dreams no matter how hard things got. Seeing that side of you honestly inspires me a lot more than you probably realize.
+
+Sometimes I think you don’t even notice how much effort you put into everything, but I do. I see how tired you get, how much pressure you carry, and how you still try your best anyway. That’s one of the things I admire most about you. You’re so strong in ways people don’t always see.
+
+I’m genuinely so proud of you for everything you’ve done and everything you’re still trying to achieve. You deserve all the good things coming your way because you worked so hard for them. And even during the times when you doubt yourself, I hope you remember that there’s someone here who believes in you so much.
+
+As long as I’m here, you’ll always have someone who’s proud of you, someone who supports you, and someone who’ll keep cheering for you no matter what happens. I just hope you never forget how amazing you really are, because honestly, you inspire me every single day.
+
+Whenever someone asks me what love is, I’ll always think of you.
+
+Because love isn’t about finding a perfect person — no one truly is. It’s about finding someone you choose every single day, through every season, every flaw, and every moment. And if there’s one person I would always choose, it would be you.
+
+I love how we share the same heart—
+our love for animals, for cats, and for dogs,
+and the simple joy of riding together, kahit wala nang pera, basta may gas! hahaha
+always feels like us against the world. always the best feeling in the world xD.
+
+I don’t just want a future.
+I want a future with you.
+A life we both deserve.
+
+I want to build it with you.
+For you.
+Always.
+
+
+I love you, palagi ❤️`;
+
+let i = 0;
+function typeWriter() {
+    if (i < text.length) {
+        document.getElementById("typed-text").innerHTML +=
+            text[i] === "\n" ? "<br>" : text[i];
+        i++;
+        setTimeout(typeWriter, 40);
+    }
+}
+
+window.addEventListener("load", () => {
+    const letter = document.querySelector(".letter");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                typeWriter();
+            }
+        });
+    }, { threshold: 0.3 });
+
+    observer.observe(letter);
+});
+</script>
+
+</body>
+</html>

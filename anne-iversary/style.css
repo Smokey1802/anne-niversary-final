@@ -1,0 +1,244 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #ffffff;
+    color: #333;
+    text-align: center;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+h1, h2 {
+    color: #d6336c;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #dca6b5; /* fallback color */
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('photo1.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+.hero h1 {
+    text-shadow: 0 0 10px rgba(255,255,255,0.8);
+}
+
+.hero h1 {
+    position: relative;
+    display: inline-block; /* shrink to text width */
+    padding: 10px 20px;
+    color: rgb(255, 251, 251);
+    font-size: 40px;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.hero h1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(485129507_2135103270286493_5858224244983540710_n.jpg) center/cover no-repeat;
+    opacity: 0.2; /* slight opacity for the h1 only */
+    z-index: -1; /* behind the text */
+    border-radius: 5px; /* optional */
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 23px;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #dca6b5; /* fallback color */
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(485129507_2135103270286493_5858224244983540710_n.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+#musicBtn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.8);
+}
+
+/* STORY */
+.story {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* GALLERY */
+.gallery {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; /* THIS is what gives spacing */
+    padding: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;        /* you can adjust this */
+    object-fit: cover;    /* prevents distortion */
+    border-radius: 10px;
+    display: block;
+}
+
+.gallery-item img {
+    aspect-ratio: 4 / 5;
+    width: 100%;
+    object-fit: cover;
+}
+
+.image-wrapper {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* ensures perfect square for all images */
+    overflow: hidden;
+    border-radius: 15px;
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* fills the square without distortion */
+    transition: transform 0.3s;
+    display: block;
+}
+
+.image-wrapper img:hover {
+    transform: scale(1.1);
+}
+
+.gallery-item p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555;
+    text-align: center;
+}
+
+/* LETTER */
+.letter {
+    max-width: 600px;
+    margin: auto;
+    background: #ffe6f0;
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 1.6;
+}
+
+.gallery-images div {
+    margin: 10px;
+}
+
+.gallery-images p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    background: #d6336c;
+    color: white;
+    padding: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .gallery-images img {
+        width: 90%;
+    }
+}
+
+/* FADE IN ANIMATION */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp 5s linear infinite;
+    color: #ff4d6d;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+
+.gallery-images img {
+    cursor: pointer;
+}
+
+
+
+#typed-text::after {
+    content: "|";
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+#typed-text {
+    white-space: normal;
+}
+
+
